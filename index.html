@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ченелінг + Рейкі «Гроші» · Олена Орлова</title>
+<meta name="description" content="Щочетверга безкоштовна дихально-медитативна практика: ченелінг + енергія Рейкі «Гроші». Ти працюєш зі своїм грошовим запитом, Олена веде голосом.">
+<meta property="og:title" content="Ченелінг + Рейкі «Гроші»: твій запит, твоє дихання, мій голос">
+<meta property="og:description" content="Щочетверга о 16:00 за Берліном / 17:00 за Києвом. Безкоштовно, у Telegram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600;1,700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --choc:#2a1a14; --choc2:#3a251c; --choc3:#4b3126;
+    --beige:#e9d9c4; --beige2:#cdb79c; --cream:#f7efe4;
+    --gold:#d4ae6a; --gold2:#b98d45; --muted:#b8a48d;
+    --tg:"https://t.me/+2XVele41YOpmZGYy";
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Manrope",system-ui,sans-serif;
+    background:var(--choc); color:var(--beige);
+    font-size:17px; line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .serif{font-family:"Cormorant Garamond",Georgia,serif}
+  .wrap{max-width:720px;margin:0 auto;padding:0 22px}
+  section{padding:64px 0;position:relative}
+  h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;color:var(--cream);line-height:1.15}
+  h1{font-size:clamp(34px,8.5vw,56px)}
+  h2{font-size:clamp(28px,6.5vw,40px);margin-bottom:22px}
+  .gold{color:var(--gold)}
+  .eyebrow{
+    font-size:13px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--gold);margin-bottom:18px;display:block
+  }
+  .line{width:64px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:26px auto}
+
+  /* buttons */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    padding:17px 30px;border-radius:60px;text-decoration:none;
+    font-weight:600;font-size:17px;color:var(--choc);
+    background:linear-gradient(135deg,#f0d49a,var(--gold) 45%,var(--gold2));
+    box-shadow:0 10px 30px -8px rgba(212,174,106,.55);
+    transition:transform .2s, box-shadow .2s;
+  }
+  .btn:hover{transform:translateY(-2px);box-shadow:0 16px 36px -8px rgba(212,174,106,.7)}
+  .btn svg{width:20px;height:20px}
+
+  /* hero */
+  .hero{
+    display:flex;align-items:center;text-align:center;padding:72px 0 64px;
+    background:
+      radial-gradient(ellipse 80% 50% at 70% 20%,rgba(212,174,106,.22),transparent 60%),
+      radial-gradient(ellipse 60% 40% at 10% 90%,rgba(205,183,156,.14),transparent 60%),
+      linear-gradient(180deg,var(--choc2),var(--choc));
+    overflow:hidden;
+  }
+  .hero::before,.hero::after{
+    content:"";position:absolute;border-radius:50%;filter:blur(2px);opacity:.5;
+    background:radial-gradient(circle,rgba(233,217,196,.18),transparent 70%);
+  }
+  .hero::before{width:420px;height:420px;right:-160px;top:-120px}
+  .hero::after{width:300px;height:300px;left:-120px;bottom:-80px}
+  .hero .wrap{position:relative;z-index:1}
+  .hero p.lead{font-size:15.5px;font-style:italic;text-align:center;color:var(--beige2);max-width:440px;margin:20px auto 28px}
+  .hero .when{
+    display:block;margin-bottom:18px;color:var(--gold);
+    font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:700;
+    font-size:clamp(24px,6.4vw,32px);letter-spacing:.01em
+  }
+  .hero h1 span{display:block}
+  .next{
+    display:inline-block;margin-top:26px;padding:10px 18px;border:1px solid rgba(212,174,106,.35);
+    border-radius:40px;font-size:14px;color:var(--beige2)
+  }
+  .next b{color:var(--gold);font-weight:600}
+  .sparkles{position:absolute;inset:0;pointer-events:none}
+  .sparkles i{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--gold);opacity:0;animation:tw 4s infinite}
+  @keyframes tw{0%,100%{opacity:0}50%{opacity:.9}}
+
+
+  /* ===== WOW-обкладинка: енергія + гроші ===== */
+  .hero{
+    background:
+      radial-gradient(ellipse 120% 70% at 50% 45%,#5a3a22 0%,#3a2418 40%,#1c110c 100%);
+  }
+  .hero::before,.hero::after{display:none}
+  .rays{
+    position:absolute;left:50%;top:46%;width:180vmax;height:180vmax;
+    transform:translate(-50%,-50%);pointer-events:none;opacity:.35;
+    background:repeating-conic-gradient(from 0deg,rgba(240,212,154,.16) 0deg 2deg,transparent 2deg 14deg);
+    -webkit-mask:radial-gradient(circle,#000 0%,rgba(0,0,0,.6) 22%,transparent 55%);
+            mask:radial-gradient(circle,#000 0%,rgba(0,0,0,.6) 22%,transparent 55%);
+    animation:spin 90s linear infinite;
+  }
+  @keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+  .aura{
+    position:absolute;left:50%;top:50%;width:min(130vw,680px);aspect-ratio:1;
+    transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;
+    background:radial-gradient(circle,rgba(226,178,92,.30) 0%,rgba(190,135,60,.16) 35%,rgba(150,100,45,.06) 55%,transparent 70%);
+    filter:blur(6px);animation:breathe 8s ease-in-out infinite;
+  }
+  .ring{
+    position:absolute;left:50%;top:44%;border-radius:50%;pointer-events:none;
+    border:1px solid rgba(240,212,154,.35);transform:translate(-50%,-50%) scale(.6);
+    width:min(90vw,460px);aspect-ratio:1;opacity:0;animation:ripple 8s ease-out infinite;
+  }
+  .ring.r2{animation-delay:4s}
+  @keyframes breathe{0%,100%{transform:translate(-50%,-50%) scale(.82);opacity:.75}50%{transform:translate(-50%,-50%) scale(1.08);opacity:1}}
+  @keyframes ripple{0%{transform:translate(-50%,-50%) scale(.55);opacity:.8}100%{transform:translate(-50%,-50%) scale(1.5);opacity:0}}
+  .sparkles i{
+    width:4px;height:4px;
+    background:radial-gradient(circle,#fff6dc,#e8c27a 60%,transparent 70%);
+    box-shadow:0 0 8px 2px rgba(240,200,120,.6);
+    animation:rise linear infinite;opacity:0;
+  }
+  @keyframes rise{0%{transform:translateY(0) scale(var(--s,1));opacity:0}15%{opacity:1}100%{transform:translateY(-70vh) scale(var(--s,1));opacity:0}}
+  .shine{
+    background:linear-gradient(100deg,#c9974a 0%,#f7e2a8 25%,#fff4d2 35%,#e0b263 50%,#b98d45 70%,#f3d896 90%);
+    background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;
+    animation:shine 5s linear infinite;
+    filter:drop-shadow(0 0 18px rgba(240,200,120,.35));
+  }
+  @keyframes shine{to{background-position:-220% center}}
+  .hero h1{text-shadow:0 2px 18px rgba(20,10,6,.85)}
+  .hero .gold{color:#e6bf74}
+  .hero .when{text-shadow:0 2px 14px rgba(20,10,6,.8)}
+  .hero .btn{box-shadow:0 12px 36px -6px rgba(240,200,120,.7)}
+  @keyframes glow{0%,100%{box-shadow:0 10px 30px -8px rgba(212,174,106,.55),0 0 0 0 rgba(240,212,154,.45)}50%{box-shadow:0 14px 40px -6px rgba(240,200,120,.85),0 0 0 10px rgba(240,212,154,0)}}
+  .hero h1{margin-bottom:30px}
+  .hero .next{display:block;border:none;padding:0;margin-top:18px;font-size:15px;color:var(--beige);text-shadow:0 2px 10px rgba(20,10,6,.9)}
+  @media (prefers-reduced-motion:reduce){.rays,.aura,.ring,.shine,.hero .btn{animation:none}}
+
+  /* scenes */
+  .scenes p{
+    font-family:"Cormorant Garamond",serif;font-size:clamp(22px,5vw,27px);
+    color:var(--cream);line-height:1.35;padding:16px 0;
+    border-bottom:1px solid rgba(212,174,106,.15)
+  }
+  .scenes p:last-of-type{border:none}
+  .soft{margin-top:26px;color:var(--beige2);font-size:17px}
+
+  /* steps */
+  .steps{background:linear-gradient(180deg,var(--choc),var(--choc2))}
+  .step{display:flex;gap:18px;margin-bottom:26px}
+  .num{
+    flex:0 0 44px;height:44px;border-radius:50%;border:1px solid var(--gold);
+    display:flex;align-items:center;justify-content:center;
+    font-family:"Cormorant Garamond",serif;font-size:22px;color:var(--gold)
+  }
+  .step b{color:var(--cream);font-weight:600}
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:34px 0 10px}
+  .fact{
+    text-align:center;padding:16px 8px;border-radius:16px;
+    background:rgba(233,217,196,.06);border:1px solid rgba(212,174,106,.2)
+  }
+  .fact .big{font-family:"Cormorant Garamond",serif;font-size:24px;color:var(--gold);line-height:1.1}
+  .fact small{font-size:12.5px;color:var(--muted)}
+  .poster{
+    display:block;width:100%;max-width:420px;margin:34px auto 0;border-radius:18px;
+    box-shadow:0 24px 60px -20px rgba(0,0,0,.7);border:1px solid rgba(212,174,106,.25)
+  }
+
+  /* about */
+  .about{background:var(--choc2)}
+  .about p{margin-bottom:16px}
+  .motto{
+    font-family:"Cormorant Garamond",serif;font-style:italic;font-size:28px;
+    color:var(--gold);text-align:center;margin-top:30px
+  }
+
+  /* gifts */
+  .gifts ul{list-style:none}
+  .gifts li{padding:12px 0 12px 34px;position:relative}
+  .gifts li::before{content:"✦";position:absolute;left:4px;top:11px;color:var(--gold)}
+  .gifts li b{color:var(--cream);font-weight:600}
+
+  /* faq */
+  .faq details{
+    border:1px solid rgba(212,174,106,.2);border-radius:16px;margin-bottom:12px;
+    background:rgba(233,217,196,.04);overflow:hidden
+  }
+  .faq summary{
+    cursor:pointer;list-style:none;padding:18px 52px 18px 20px;position:relative;
+    color:var(--cream);font-weight:600
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{
+    content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);
+    color:var(--gold);font-size:24px;transition:transform .25s
+  }
+  .faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+  .faq details p{padding:0 20px 18px;color:var(--beige2)}
+
+  /* final */
+  .final{
+    text-align:center;
+    background:radial-gradient(ellipse 70% 60% at 50% 40%,rgba(212,174,106,.2),transparent 70%),var(--choc)
+  }
+  .final p{margin:16px auto 32px;max-width:480px}
+
+  footer{
+    padding:40px 0 110px;font-size:13px;color:var(--muted);text-align:center;
+    border-top:1px solid rgba(212,174,106,.12)
+  }
+  footer a{color:var(--beige2)}
+  footer .imp{margin-top:14px;line-height:1.7}
+
+  /* sticky mobile cta */
+  .sticky{
+    position:fixed;left:12px;right:12px;bottom:12px;z-index:50;
+    display:flex;justify-content:center;
+    transform:translateY(140%);transition:transform .35s ease;
+  }
+  .sticky.show{transform:none}
+  .sticky .btn{width:100%;max-width:440px;padding:15px 20px}
+  @media(min-width:900px){.sticky{display:none}footer{padding-bottom:40px}}
+
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.sparkles{display:none}}
+
+  /* ===== LUXURY-обкладинка ===== */
+  .hero.lux{
+    min-height:92svh;padding:90px 0 80px;
+    background:
+      radial-gradient(ellipse 70% 45% at 50% 38%,rgba(201,151,74,.28),transparent 70%),
+      radial-gradient(ellipse 140% 90% at 50% 50%,#3b2419 0%,#2a1911 55%,#150b07 100%);
+  }
+  .hero.lux .rays{display:none}
+  .hero.lux .aura{opacity:.7}
+  /* шовкові хвилі кольору шампань, як на твоїй афіші */
+  .silk{position:absolute;pointer-events:none;filter:blur(.5px)}
+  .silk.s1{
+    width:78vw;max-width:520px;aspect-ratio:.75;right:-34vw;top:-14%;
+    border-radius:58% 42% 46% 54% / 52% 38% 62% 48%;
+    background:linear-gradient(200deg,#f1e2cc 0%,#d6bc9c 28%,#9c7a5c 58%,rgba(90,60,40,0) 85%);
+    opacity:.55;transform:rotate(-12deg);
+    box-shadow:inset 18px -10px 40px rgba(255,240,215,.35);
+  }
+  .silk.s2{
+    width:70vw;max-width:460px;aspect-ratio:.8;left:-38vw;bottom:-18%;
+    border-radius:46% 54% 40% 60% / 60% 44% 56% 40%;
+    background:linear-gradient(20deg,#e6d2b6 0%,#bf9f7e 30%,#7d5c42 60%,rgba(60,40,28,0) 88%);
+    opacity:.45;transform:rotate(14deg);
+  }
+  /* тонка золота рамка */
+  .frame{
+    position:absolute;inset:16px;pointer-events:none;
+    border:1px solid rgba(214,176,106,.55);
+    box-shadow:inset 0 0 0 6px transparent,inset 0 0 0 7px rgba(214,176,106,.18);
+  }
+  .dia{position:absolute;top:50%;width:10px;height:10px;background:#d6b06a;transform:translate(-50%,-50%) rotate(45deg)}
+  .dia.dl{left:0}.dia.dr{left:100%}
+  .dia::after{content:"";position:absolute;inset:-5px;border:1px solid rgba(214,176,106,.5)}
+  /* золото як фольга */
+  .foil{
+    background:linear-gradient(180deg,#fbeec4 0%,#ecc77c 28%,#b7843a 52%,#f3d690 72%,#c79a4e 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 2px 10px rgba(0,0,0,.55));
+  }
+  .hero.lux .when{margin:0 0 6px;text-shadow:none}
+  .hero.lux .when .foil{display:block;font-size:clamp(40px,11vw,62px);line-height:1.05;font-weight:600}
+  .hero.lux .when small{
+    display:block;margin-top:10px;font-family:"Manrope",sans-serif;font-style:normal;font-weight:500;
+    font-size:12.5px;letter-spacing:.34em;text-transform:uppercase;color:#d9c3a3
+  }
+  .orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:22px auto 24px}
+  .orn i{width:70px;height:1px;background:linear-gradient(90deg,transparent,#d6b06a)}
+  .orn i:last-child{transform:scaleX(-1)}
+  .orn b{width:7px;height:7px;background:#d6b06a;transform:rotate(45deg)}
+  .hero.lux h1{font-weight:500;font-size:clamp(32px,8.6vw,54px);color:#f6ecdd;letter-spacing:.005em;margin-bottom:36px}
+  .hero.lux h1 .foil{font-style:italic;font-weight:600;padding:0 .08em}
+  .luxbtn{
+    padding:19px 44px;font-size:14px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;
+    color:#2a1810;border:1px solid rgba(255,240,200,.6);
+    background:linear-gradient(180deg,#f6dea0 0%,#dcb064 45%,#b98a40 100%);
+    box-shadow:0 14px 40px -10px rgba(220,170,90,.75),inset 0 1px 0 rgba(255,250,230,.8),inset 0 -2px 6px rgba(120,80,30,.35);
+  }
+  .hero.lux .next{
+    margin-top:22px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#cdb79c;line-height:1.9
+  }
+  @media(min-width:700px){.silk.s1{right:-120px}.silk.s2{left:-140px}}
+
+  /* ===== ПАЛІТРА «ЧЕТВЕР · ГАНЕШ · ГРОШІ» =====
+     Четвер — день Юпітера (Гуру): шафран, жовте золото, достаток.
+     Ганеш — сіндур (глибокий червоний), чорнобривці, шафран.
+     Основа — темне вино/бордо, акценти — шафраново-жовте золото, текст — слонова кістка. */
+  :root{
+    --choc:#22090e; --choc2:#34101a; --choc3:#4a1822;
+    --beige:#f6e8d2; --beige2:#e2c3a4; --cream:#fff6e6;
+    --gold:#f0bb4a; --gold2:#c98a22; --muted:#c9a88c;
+    --saffron:#f39a2b; --sindoor:#9e1f2b;
+  }
+  body{background:var(--choc)}
+  .eyebrow{color:var(--saffron)}
+  h2{position:relative;padding-bottom:18px}
+  h2::after{
+    content:"";position:absolute;left:0;bottom:0;width:90px;height:1px;
+    background:linear-gradient(90deg,var(--gold),transparent);
+  }
+  .final h2::after{left:50%;transform:translateX(-50%);background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+  .steps{background:linear-gradient(180deg,var(--choc),var(--choc2))}
+  .about{background:
+    radial-gradient(ellipse 90% 50% at 50% 55%,rgba(158,31,43,.16),transparent 75%),
+    linear-gradient(180deg,var(--choc2) 0%,#2c0d15 50%,var(--choc) 100%)}
+  .scenes p{border-bottom-color:rgba(240,187,74,.18)}
+  .num{border-color:var(--gold);color:var(--gold);background:radial-gradient(circle,rgba(243,154,43,.15),transparent 70%)}
+  .fact,.faq details{background:rgba(240,187,74,.05);border-color:rgba(240,187,74,.25)}
+  .gifts li::before{color:var(--saffron)}
+  .motto{color:var(--gold)}
+  .final{background:radial-gradient(ellipse 70% 60% at 50% 40%,rgba(243,154,43,.22),transparent 70%),var(--choc)}
+  footer{border-top-color:rgba(240,187,74,.15)}
+
+  /* перший екран */
+  .hero.lux{
+    background:
+      radial-gradient(ellipse 70% 42% at 50% 36%,rgba(243,170,60,.30),transparent 70%),
+      radial-gradient(ellipse 140% 90% at 50% 50%,#4a1420 0%,#2c0b12 55%,#14050a 100%);
+  }
+  .aura{background:radial-gradient(circle,rgba(246,180,70,.30) 0%,rgba(214,120,40,.14) 35%,rgba(158,31,43,.08) 55%,transparent 70%)}
+  .silk.s1{
+    background:linear-gradient(200deg,#ffe2a6 0%,#f2b24e 25%,#c9701f 52%,rgba(120,30,30,0) 85%);
+    opacity:.5;box-shadow:inset 18px -10px 40px rgba(255,236,190,.35);
+  }
+  .silk.s2{
+    background:linear-gradient(20deg,#f6c76a 0%,#d98a2a 28%,#8e2a22 60%,rgba(60,10,15,0) 88%);
+    opacity:.42;
+  }
+  .frame{border-color:rgba(240,187,74,.6);box-shadow:inset 0 0 0 7px rgba(240,187,74,.16)}
+  .dia,.orn b{background:var(--gold)}
+  .dia::after{border-color:rgba(240,187,74,.55)}
+  .orn i{background:linear-gradient(90deg,transparent,var(--gold))}
+  .foil{background:linear-gradient(180deg,#fff3c4 0%,#ffd36e 26%,#e09a2a 50%,#ffe08c 70%,#c98a22 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero.lux h1{color:var(--cream)}
+  .hero.lux .when small,.hero.lux .next{color:var(--beige2)}
+  .btn,.luxbtn{
+    color:#3a0c12;border:1px solid rgba(255,240,200,.65);
+    background:linear-gradient(180deg,#ffe39a 0%,#f5b744 45%,#d98a22 100%);
+    box-shadow:0 14px 40px -10px rgba(243,154,43,.7),inset 0 1px 0 rgba(255,250,225,.85),inset 0 -2px 6px rgba(140,60,20,.35);
+  }
+
+  .about{padding-bottom:28px}
+  .motto{margin-top:64px;margin-bottom:0}
+  .gifts{padding-top:56px}
+
+  .hero.lux .next{margin-top:48px}
+  .hero.lux .next .nd{display:block;margin-bottom:12px}
+  .hero.lux .next .nt{display:block;font-size:17px;letter-spacing:.08em;color:var(--cream)}
+
+  .hero.lux h1{margin-bottom:64px}
+
+  /* гармонійна обкладинка */
+  .hero.lux .wrap{display:flex;flex-direction:column;align-items:center}
+  .hero.lux .orn{margin:0 auto 34px}
+  .hero.lux h1{font-size:clamp(40px,11vw,64px);line-height:1.12;margin-bottom:56px}
+  .hero.lux .luxbtn{margin-bottom:52px}
+  .sched{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .sched .sd{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(30px,8vw,40px);line-height:1.1}
+  .sched .st{font-size:17px;letter-spacing:.08em;color:var(--cream)}
+  .sched .sf{margin-top:4px;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--beige2)}
+</style>
+</head>
+<body>
+
+<!-- 1. ПЕРШИЙ ЕКРАН -->
+<header class="hero lux">
+  <div class="silk s1"></div><div class="silk s2"></div><div class="aura"></div>
+  <div class="frame"><span class="dia dl"></span><span class="dia dr"></span></div>
+  <div class="wrap">
+    <div class="orn"><i></i><b></b><i></i></div>
+    <h1><span>Твій запит.</span><span>Твоє дихання.</span><span class="foil">Мій голос поруч.</span></h1>
+    <a class="btn tg luxbtn" href="#">Хочу на практику</a>
+    <div class="sched">
+      <span class="foil sd">Щочетверга</span>
+      <span class="st">16:00 🇪🇺 &nbsp;/&nbsp; 17:00 🇺🇦</span>
+      <span class="sf">безкоштовно · онлайн</span>
+    </div>
+  </div>
+</header>
+
+<!-- 2. КОЛИ ТОБІ СЮДИ -->
+<section class="scenes">
+  <div class="wrap reveal">
+    <span class="eyebrow">Тобі сюди, якщо…</span>
+    <p>Ти вкотре подумки рахуєш, чи вистачить до кінця місяця.</p>
+    <p>Каву, сукню, навчання для себе відкладаєш «на потім».</p>
+    <p>Називаєш ціну — і одразу додаєш: «Ну, можна й дешевше».</p>
+    <p>Відчуваєш, що можеш більше, але щось ніби тримає за руку.</p>
+    <div class="soft">Тут не треба бути сильною. Можна просто прийти з тим, що є.</div>
+  </div>
+</section>
+
+<!-- 3. ЯК ПРОХОДИТЬ ЧЕТВЕР -->
+<section class="steps">
+  <div class="wrap reveal">
+    <span class="eyebrow">Як проходить енергосесія</span>
+    <h2>Ти працюєш сама.<br>Я поруч — голосом.</h2>
+    <p style="font-style:italic;color:var(--beige2);margin:-8px 0 28px">Дихально-медитативна практика «Ченелінг + Рейкі Гроші».</p>
+
+    <div class="step"><div class="num">1</div>
+      <div><b>Проговорюєш запит для себе.</b> Тихо, своїми словами, нікому не розповідаючи: «хочу перестати боятися брати гроші», «хочу, щоб вистачало й на себе».</div></div>
+    <div class="step"><div class="num">2</div>
+      <div><b>Дихаєш і слухаєш мій голос.</b> Я веду тебе крок за кроком: вдих, видих, тиша, у якій ти чуєш себе.</div></div>
+    <div class="step"><div class="num">3</div>
+      <div><b>Ченелінг і енергія Рейкі «Гроші».</b> Ти сама відкриваєш те, що стоїть між тобою і грошима. У кожної це своє, і саме тому працюєш ти, а не я за тебе.</div></div>
+    <div class="step"><div class="num">4</div>
+      <div><b>Повертаєшся</b> з тим, що побачила й відчула. Часто це одна проста думка, яку ти давно не дозволяла собі почути.</div></div>
+
+    <div class="facts">
+      <div class="fact"><div class="big">16:00</div><small>Берлін</small></div>
+      <div class="fact"><div class="big">17:00</div><small>Київ</small></div>
+      <div class="fact"><div class="big">20–40</div><small>хвилин</small></div>
+    </div>
+    <p style="text-align:center;color:var(--beige2);font-size:15px">Тільки наживо, без запису. Тому кожна практика — як зустріч, яку не відкладеш.</p>
+  </div>
+</section>
+
+<!-- 4. ЧОМУ Я -->
+<section class="about">
+  <div class="wrap reveal">
+    <span class="eyebrow">Чому я</span>
+    <h2>Я Олена. Про гроші я знаю не з книжок.</h2>
+    <p>Двадцять років я працювала в торгівлі. Починала за прилавком на харківському ринку, потім мала власні магазини на Prom і Rozetka. Я рахувала виторг, борги і не раз починала з нуля.</p>
+    <p>Тому казок у стилі «просто відпусти, і гроші прийдуть» не буде. Я веду лише ті практики, які спершу пройшла сама.</p>
+    <div class="motto">Твоє Життя — Твої Правила</div>
+  </div>
+</section>
+
+<!-- 5. ЩО ЩЕ В ГРУПІ -->
+<section class="gifts">
+  <div class="wrap reveal">
+    <span class="eyebrow">Що ще чекає в групі</span>
+    <h2>Не лише четверг</h2>
+    <ul>
+      <li><b>«Твій Код Дня»</b>: щоденна підказка за фазою Місяця</li>
+      <li><b>Короткі практики</b>, які легко вмістити між справами</li>
+      <li><b>Три подарунки при вступі:</b> практикум «Код твоєї свободи», гайди «Жінка, яка чує себе» та «Пам’ять і молодість мозку»</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 6. FAQ -->
+<section class="faq">
+  <div class="wrap reveal">
+    <span class="eyebrow">Чесно про головне</span>
+    <h2>Те, про що ти, мабуть, хочеш спитати</h2>
+    <details><summary>Скільки коштує?</summary>
+      <p>Нічого. Група й четвергові практики безкоштовні.</p></details>
+    <details><summary>Треба комусь розповідати свій запит?</summary>
+      <p>Ні. Ти проговорюєш його тільки для себе. Він залишається з тобою.</p></details>
+    <details><summary>Що потрібно для практики?</summary>
+      <p>Тихе місце, навушники й до 40 хвилин, коли тебе ніхто не смикає. Досвід медитацій не потрібен.</p></details>
+    <details><summary>Буде запис, якщо не встигну?</summary>
+      <p>Ні, практика відбувається тільки наживо. Постав собі нагадування на четверг.</p></details>
+    <details><summary>Я не вірю в енергії. Мені можна?</summary>
+      <p>Можна. Прийди й подивись, що відчуєш. Скептикам теж буває цікаво.</p></details>
+    <details><summary>Гроші прийдуть одразу?</summary>
+      <p>Не обіцяю. Практика допомагає почути себе й побачити, що тримає. Далі діяти тобі, але вже не наосліп.</p></details>
+  </div>
+</section>
+
+<!-- 7. ФІНАЛ -->
+<section class="final">
+  <div class="wrap reveal">
+    <h2>Твій запит уже є.<br><span class="gold">Просто прийди з ним.</span></h2>
+    <p>Заходь у групу —<br>і в четверг подихаємо&nbsp;разом.</p>
+    <a class="btn tg" href="#">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg>
+      Іду в четверг
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>Практики самопізнання та саморозвитку. Не є медичною чи психологічною допомогою і не замінює її.</div>
+    <div class="imp">
+      <b>Impressum</b><br>
+      Olena Orlova<br>
+      Tel.: <a href="tel:+491603889404">+49 160 3889404</a><br>
+      E-Mail: <a href="mailto:orlovae285@gmail.com">orlovae285@gmail.com</a><br>
+      Instagram: <a href="https://instagram.com/orlova.olena8" target="_blank" rel="noopener">@orlova.olena8</a>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky">
+  <a class="btn tg luxbtn" href="#">Хочу на практику</a>
+</div>
+
+<script>
+  // Посилання на Telegram-групу (міняється в одному місці)
+  const TG = "https://t.me/+2XVele41YOpmZGYy";
+  document.querySelectorAll("a.tg").forEach(a => { a.href = TG; a.target = "_blank"; a.rel = "noopener"; });
+
+
+
+  // Плавна поява блоків
+  const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target);} }),{threshold:.15});
+  document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+
+  // Кнопка знизу на телефоні — з'являється після першого екрана
+  const sticky = document.getElementById("sticky");
+  const hero = document.querySelector(".hero");
+  new IntersectionObserver(([e])=>sticky.classList.toggle("show", !e.isIntersecting)).observe(hero);
+</script>
+</body>
+</html>
